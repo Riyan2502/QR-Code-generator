@@ -43,7 +43,16 @@ def save_qrcode_image(data: str, output_name: str) -> str:
     )
     qr.add_data(data)
     qr.make(fit=True)
-    img = qr.make_image(fill_color="black", back_color="white")
+
+    try:
+        # Cara normal, pakai Pillow (butuh komponen C, tidak selalu jalan di iOS)
+        img = qr.make_image(fill_color="black", back_color="white")
+    except ImportError:
+        # Fallback: writer PNG murni Python, tidak butuh Pillow.
+        # Dipakai otomatis di platform seperti iOS (a-Shell) yang menolak
+        # binary C Pillow karena aturan code signing.
+        from qrcode.image.pure import PyPNGImage
+        img = qr.make_image(image_factory=PyPNGImage)
 
     output_path = f"{output_name}.png"
     img.save(output_path)
