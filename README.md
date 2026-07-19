@@ -19,8 +19,8 @@ Program Python interaktif berbasis teks untuk membuat QR Code dari berbagai jeni
 ## Instalasi
 
 ```bash
-git clone https://github.com/Riyan2502/qrgen.git
-cd qrgen
+git clone https://github.com/Riyan2502/QR-Code-generator.git
+cd QR-Code-generator
 pip install -r requirements.txt
 ```
 
