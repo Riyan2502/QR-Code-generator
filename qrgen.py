@@ -1,25 +1,6 @@
-#!/usr/bin/env python3
-"""
-qrgen.py
-
-Program interaktif berbasis teks untuk membuat QR Code dari berbagai
-jenis data: URL, WiFi, Teks bebas, Kontak (vCard), Email, SMS,
-Telepon, dan Lokasi (Geo).
-
-Instal dependency dulu (sekali saja):
-    pip install qrcode[pil]
-
-Cara pakai:
-    python qrgen.py
-    (lalu ikuti menu yang muncul)
-"""
-
 import sys
 import re
 import qrcode
-
-
-# ---------- util ----------
 
 def ask(prompt: str, allow_empty: bool = False) -> str:
     while True:
