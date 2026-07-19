@@ -1,4 +1,4 @@
-# QR Code Generator (qrgen)
+# QR Code Generator 
 
 Program Python interaktif berbasis teks untuk membuat QR Code dari berbagai jenis data: URL, WiFi, teks bebas, kontak (vCard), email, SMS, telepon, dan lokasi (geo).
 
@@ -53,3 +53,4 @@ Hasil: `wifi_rumah.png` — begitu dipindai kamera HP, langsung muncul opsi "Con
 ## Lisensi
 
 Proyek ini dilisensikan di bawah [MIT License](LICENSE).
+
